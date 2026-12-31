@@ -1,0 +1,47 @@
+SKILL_CL_REM_3Dshorts_V1 - LICENCE
+Copyright (c) 2026 Leverage Wolf. All rights reserved.
+
+This licence covers the skill: its code, instructions, characters, places,
+pictures and documents, and the user guide that comes with it. By installing or
+using the skill you accept these terms.
+
+1. WHAT YOU MAY DO
+   - Install and use the skill yourself, on any computer you use.
+   - Make as many videos as you like, for yourself or for clients.
+   - Publish, monetise and sell those videos. No credit is needed.
+   - Change the skill for your own use.
+
+2. WHAT YOU MAY NOT DO
+   - Share, upload, resell, rent or give away the skill or any part of it,
+     changed or unchanged, free or paid. This includes public repositories,
+     file-sharing links, other courses and other communities.
+   - Share your copy or your download access with other people. Each person
+     needs their own copy from the author.
+   - Use the skill's files to make a competing skill, template or asset pack.
+   - Sell or share the built-in characters, places or props as separate files,
+     or claim that you created them.
+   - Remove this licence or the copyright line.
+
+3. YOUR VIDEOS
+   The videos you make are yours, as far as the author's rights go. The built-in
+   characters and places stay the author's, and other users may use them too.
+   You are responsible for what you publish: facts, people's rights, platform
+   rules, and any label the platform asks for on AI-made content.
+
+4. OTHER PEOPLE'S SOFTWARE
+   Fonts, libraries and programs made by others keep their own licences, and
+   nothing here limits the rights those licences give you. They are listed in
+   README.md. Voice services have their own terms and prices; you pay for your
+   own use of them.
+
+5. NO WARRANTY
+   The skill is provided "as is". Views, income and results are not promised.
+   As far as the law allows, the author is not liable for losses or costs that
+   come from using it, including paid voice calls.
+
+6. ENDING
+   If you break these terms, your right to use the skill ends and you must
+   delete your copies. Videos you published before that may stay online.
+
+Nothing here takes away rights that the law gives you and that cannot be waived.
+For any other use, ask the author for written permission first.

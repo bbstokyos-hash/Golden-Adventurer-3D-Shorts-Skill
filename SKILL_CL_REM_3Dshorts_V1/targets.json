@@ -1,0 +1,591 @@
+{
+ "editing": {
+  "duration": {
+   "min": 50,
+   "target": 65,
+   "max": 87,
+   "unit": "s",
+   "how": "measured",
+   "n": 35
+  },
+  "changes_per_min": {
+   "min": 30.3,
+   "target": 36.5,
+   "max": 47,
+   "unit": "/min",
+   "how": "measured",
+   "n": 35
+  },
+  "share_hard_cut": {
+   "min": 0.41,
+   "target": 0.66,
+   "max": 0.88,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "share_blend": {
+   "min": 0,
+   "target": 0.02,
+   "max": 0.08,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "share_travel": {
+   "min": 0.1,
+   "target": 0.34,
+   "max": 0.58,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "shot_len_median": {
+   "min": 1.07,
+   "target": 1.47,
+   "max": 2.07,
+   "unit": "s",
+   "how": "measured",
+   "n": 35
+  },
+  "shot_len_longest": {
+   "min": 2.5,
+   "target": 4.5,
+   "max": 9.7,
+   "unit": "s",
+   "how": "measured",
+   "n": 35
+  },
+  "first_change": {
+   "min": 0.3,
+   "target": 1.2,
+   "max": 4.2,
+   "unit": "s",
+   "how": "measured",
+   "n": 35
+  },
+  "changes_first_5s": {
+   "min": 1,
+   "target": 3,
+   "max": 6,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "changes_first_10s": {
+   "min": 3,
+   "target": 6,
+   "max": 10,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "blend_length": {
+   "min": 9.0,
+   "target": 14.0,
+   "max": 16.3,
+   "unit": "frames",
+   "how": "measured",
+   "n": 35
+  }
+ },
+ "story": {
+  "words": {
+   "min": 190,
+   "target": 235,
+   "max": 290,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "wpm": {
+   "min": 210,
+   "target": 217,
+   "max": 236,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "sentences": {
+   "min": 10,
+   "target": 20,
+   "max": 30,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "first_sentence_words": {
+   "min": 9.0,
+   "target": 14.0,
+   "max": 19.0,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "numbers": {
+   "min": 1.4,
+   "target": 4.0,
+   "max": 9.0,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "time_words": {
+   "min": 2.0,
+   "target": 4.0,
+   "max": 10.2,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "questions": {
+   "min": 0.0,
+   "target": 1.0,
+   "max": 2.0,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "sentence_words_median": {
+   "min": 10.0,
+   "target": 14.5,
+   "max": 18.6,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  }
+ },
+ "camera": {
+  "moves_per_10s": {
+   "min": 0.8,
+   "target": 2.6,
+   "max": 4.0,
+   "unit": "/10s",
+   "how": "measured",
+   "n": 35
+  },
+  "calm_share": {
+   "min": 0.039,
+   "target": 0.131,
+   "max": 0.24,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "push_share": {
+   "min": 0.524,
+   "target": 0.661,
+   "max": 0.733,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "pull_share": {
+   "min": 0.183,
+   "target": 0.28,
+   "max": 0.365,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "static_share": {
+   "min": 0.016,
+   "target": 0.035,
+   "max": 0.095,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "roll_share": {
+   "min": 0.269,
+   "target": 0.432,
+   "max": 0.614,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "hook_peak_time": {
+   "min": 0.567,
+   "target": 2.567,
+   "max": 4.7,
+   "unit": "s",
+   "how": "measured",
+   "n": 35
+  },
+  "move_duration": {
+   "min": 1.04,
+   "target": 1.467,
+   "max": 2.273,
+   "unit": "s",
+   "how": "measured",
+   "n": 35
+  },
+  "ease_peak_position": {
+   "min": 0.404,
+   "target": 0.487,
+   "max": 0.541,
+   "unit": "0-1",
+   "how": "measured",
+   "n": 35
+  },
+  "drift_push_between_moves": {
+   "min": 6,
+   "target": 14.7,
+   "max": 16.9,
+   "unit": "%/s",
+   "how": "measured",
+   "n": 35
+  },
+  "drift_pan_between_moves": {
+   "min": 1.3,
+   "target": 2.7,
+   "max": 5.8,
+   "unit": "% width/s",
+   "how": "measured",
+   "n": 35
+  }
+ },
+ "timing": {
+  "changes_within_3_frames_of_a_word_start": {
+   "min": 0.586,
+   "target": 0.7,
+   "max": 0.822,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "sentence_starts_with_a_change_within_12f": {
+   "min": 0.414,
+   "target": 0.643,
+   "max": 0.853,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  }
+ },
+ "look": {
+  "luma": {
+   "min": 78,
+   "target": 105,
+   "max": 140,
+   "unit": "0-255",
+   "how": "measured",
+   "n": 35
+  },
+  "black_level_p2": {
+   "min": 10.8,
+   "target": 27.0,
+   "max": 41.2,
+   "unit": "0-255",
+   "how": "measured",
+   "n": 35
+  },
+  "white_level_p98": {
+   "min": 223.0,
+   "target": 236.0,
+   "max": 245.6,
+   "unit": "0-255",
+   "how": "measured",
+   "n": 35
+  },
+  "saturation": {
+   "min": 72,
+   "target": 103,
+   "max": 139,
+   "unit": "0-255",
+   "how": "measured",
+   "n": 35
+  },
+  "corner_to_centre_luma": {
+   "min": 0.43,
+   "target": 0.739,
+   "max": 0.876,
+   "unit": "",
+   "how": "corner boxes against the centre of the median picture",
+   "n": 35
+  },
+  "cast_shadow_to_lit_display": {
+   "min": 0.4,
+   "target": 0.52,
+   "max": 0.58,
+   "how": "5 hand-placed sample pairs",
+   "n": 5
+  },
+  "outdoor_shadow_hue_deg": {
+   "min": 174,
+   "target": 228,
+   "max": 304,
+   "how": "4 hand-placed sample pairs",
+   "n": 4
+  }
+ },
+ "character": {
+  "outline_to_face_width": {
+   "min": 0.025,
+   "target": 0.044,
+   "max": 0.068,
+   "unit": "",
+   "how": "measured",
+   "n": 121
+  },
+  "outline_px_at_1080": {
+   "min": 7.0,
+   "target": 13.0,
+   "max": 22.0,
+   "unit": "px",
+   "how": "measured",
+   "n": 121
+  },
+  "head_width": {
+   "min": 24,
+   "target": 31,
+   "max": 40,
+   "unit": "% of frame width, people shots"
+  }
+ },
+ "sound": {
+  "loudness": {
+   "min": -15.06,
+   "target": -14.1,
+   "max": -14.0,
+   "unit": "LUFS",
+   "how": "measured",
+   "n": 35
+  },
+  "loudness_range": {
+   "min": 1.64,
+   "target": 2.2,
+   "max": 2.82,
+   "unit": "LU",
+   "how": "measured",
+   "n": 35
+  },
+  "true_peak": {
+   "min": -2.96,
+   "target": -2.0,
+   "max": -1.54,
+   "unit": "dBTP",
+   "how": "measured",
+   "n": 35
+  },
+  "voice_over_music": {
+   "min": 5.302,
+   "target": 8.025,
+   "max": 11.568,
+   "unit": "dB",
+   "how": "measured",
+   "n": 35
+  },
+  "tail_after_last_word": {
+   "min": 0.121,
+   "target": 0.293,
+   "max": 0.445,
+   "unit": "s",
+   "how": "measured",
+   "n": 35
+  },
+  "hook_vs_rest": {
+   "min": -1.18,
+   "target": 0.3,
+   "max": 1.38,
+   "unit": "LU",
+   "how": "measured",
+   "n": 35
+  },
+  "tempo_estimate": {
+   "min": 114.39,
+   "target": 129.199,
+   "max": 140.532,
+   "unit": "bpm",
+   "how": "measured",
+   "n": 35
+  },
+  "non_word_accents_per_s": {
+   "min": 0.508,
+   "target": 0.718,
+   "max": 1.037,
+   "unit": "/s",
+   "how": "measured",
+   "n": 35
+  },
+  "band_below_120hz": {
+   "min": -17.657,
+   "target": -15.831,
+   "max": -13.463,
+   "unit": "dB of total",
+   "how": "measured",
+   "n": 35
+  },
+  "band_120_400hz": {
+   "min": -2.153,
+   "target": -1.853,
+   "max": -1.567,
+   "unit": "dB of total",
+   "how": "measured",
+   "n": 35
+  },
+  "band_400_4000hz": {
+   "min": -7.056,
+   "target": -6.193,
+   "max": -5.69,
+   "unit": "dB of total",
+   "how": "measured",
+   "n": 35
+  },
+  "band_above_4khz": {
+   "min": -12.371,
+   "target": -10.987,
+   "max": -9.75,
+   "unit": "dB of total",
+   "how": "measured",
+   "n": 35
+  }
+ },
+ "voice": {
+  "pitch_median": {
+   "min": 150,
+   "target": 176,
+   "max": 200,
+   "unit": "Hz",
+   "how": "measured",
+   "n": 35
+  },
+  "pitch_range": {
+   "min": 12.4,
+   "target": 13.1,
+   "max": 15.5,
+   "unit": "semitones",
+   "how": "measured",
+   "n": 35
+  }
+ },
+ "captions": {
+  "baseline_height": {
+   "min": 66.5,
+   "target": 67.5,
+   "max": 69,
+   "unit": "% of frame",
+   "how": "measured",
+   "n": 320
+  },
+  "capital_height": {
+   "min": 2.4,
+   "target": 2.6,
+   "max": 2.9,
+   "unit": "% of frame",
+   "how": "measured",
+   "n": 320
+  },
+  "centre_x": {
+   "min": 49.028,
+   "target": 49.954,
+   "max": 50.139,
+   "unit": "% of width",
+   "how": "measured",
+   "n": 320
+  },
+  "line_width": {
+   "min": 12.222,
+   "target": 20.787,
+   "max": 33.167,
+   "unit": "% of width",
+   "how": "measured",
+   "n": 320
+  },
+  "outline": {
+   "min": 5.0,
+   "target": 6.0,
+   "max": 7.0,
+   "unit": "px at 1080",
+   "how": "measured",
+   "n": 320
+  },
+  "words_per_caption": {
+   "min": 1.203,
+   "target": 1.26,
+   "max": 1.311,
+   "unit": "",
+   "how": "measured",
+   "n": 35
+  },
+  "frames_on_screen": {
+   "min": 9.0,
+   "target": 10.0,
+   "max": 10.6,
+   "unit": "frames",
+   "how": "measured",
+   "n": 35
+  },
+  "swap_minus_word_start": {
+   "min": -0.4,
+   "target": 0.0,
+   "max": 0.4,
+   "unit": "frames",
+   "how": "measured",
+   "n": 35
+  }
+ },
+ "shot_size_mix": {
+  "extreme_close": {
+   "share": 0.02,
+   "how": "by eye on 120 random frames, flat-2D Shorts excluded"
+  },
+  "close": {
+   "share": 0.06,
+   "how": "by eye on 120 random frames, flat-2D Shorts excluded"
+  },
+  "medium_close": {
+   "share": 0.11,
+   "how": "by eye on 120 random frames, flat-2D Shorts excluded"
+  },
+  "medium_to_full": {
+   "share": 0.37,
+   "how": "by eye on 120 random frames, flat-2D Shorts excluded"
+  },
+  "wide": {
+   "share": 0.14,
+   "how": "by eye on 120 random frames, flat-2D Shorts excluded"
+  },
+  "object_insert": {
+   "share": 0.16,
+   "how": "by eye on 120 random frames, flat-2D Shorts excluded"
+  },
+  "wide_without_people": {
+   "share": 0.15,
+   "how": "by eye on 120 random frames, flat-2D Shorts excluded"
+  }
+ },
+ "acting_by_eye": {
+  "rate": "every frame (30 drawings/s)",
+  "blink_frames": [
+   3,
+   4
+  ],
+  "mouth_change_frames": [
+   1,
+   3
+  ],
+  "walk_step_frames": 14,
+  "walk_bob_pct_frame_height": 2.5,
+  "camera_shake_on_impact": "none visible on the 3 impacts checked frame by frame; the automatic kick detector failed its check and is not used",
+  "strike": {
+   "windup": [
+    4,
+    9
+   ],
+   "hold": [
+    4,
+    8
+   ],
+   "swing": [
+    2,
+    3
+   ],
+   "debris_starts_after_hit": [
+    0,
+    1
+   ]
+  }
+ },
+ "_note": "low, typical and high value (10th, 50th, 90th percentile) "
+}
